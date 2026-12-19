@@ -374,7 +374,23 @@ nav { height: 100%; display: flex; justify-content: space-between; align-items: 
 
 /* SKILLS */
 .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.skill-card { background: white; border: 1px solid var(--border); padding: 26px; border-radius: 14px; transition: .3s; }
+.skill-card { background: white; border: 1px solid var(--border); padding: 26px; border-radius: 14px; transition: .3s; position: relative; }
+.trend-badge {
+    position: absolute;
+    top: 20px; right: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: linear-gradient(100deg, #e6f6ff, #d5ecff);
+    color: #14589f;
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .8px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+.trend-badge i { width: 12px; height: 12px; }
 .skill-card:hover { transform: translateY(-6px); border-color: #8bbdf7; box-shadow: var(--shadow); }
 .skill-icon { width: 48px; height: 48px; display: grid; place-items: center; background: var(--ice); color: var(--blue); border-radius: 11px; margin-bottom: 17px; transition: .3s; }
 .skill-card:hover .skill-icon { background: var(--blue); color: white; }
@@ -837,6 +853,48 @@ footer { background: #06152d; color: #b4c8e1; text-align: center; padding: 23px 
                     <span class="tag">Jira</span>
                     <span class="tag">VS Code</span>
                     <span class="tag">Agile</span>
+                </div>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="trend-badge"><i data-lucide="trending-up"></i> Trending</span>
+                <div class="skill-icon"><i data-lucide="sparkles"></i></div>
+                <h3>AI-Assisted Analytics</h3>
+                <p>Using AI tools to speed up analysis, reporting, and insight generation.</p>
+                <div class="tags">
+                    <span class="tag">ChatGPT</span>
+                    <span class="tag">Gemini</span>
+                    <span class="tag">Copilot</span>
+                    <span class="tag">Prompt Engineering</span>
+                    <span class="tag">Natural Language Queries</span>
+                </div>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="trend-badge"><i data-lucide="trending-up"></i> Trending</span>
+                <div class="skill-icon"><i data-lucide="cloud"></i></div>
+                <h3>Cloud &amp; Modern Data Stack</h3>
+                <p>Cloud data warehousing and pipelines behind modern analytics.</p>
+                <div class="tags">
+                    <span class="tag">Snowflake</span>
+                    <span class="tag">Data Warehousing</span>
+                    <span class="tag">ETL / ELT</span>
+                    <span class="tag">Data Modeling</span>
+                    <span class="tag">Star Schema</span>
+                </div>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="trend-badge"><i data-lucide="trending-up"></i> Trending</span>
+                <div class="skill-icon"><i data-lucide="presentation"></i></div>
+                <h3>Statistics &amp; Data Storytelling</h3>
+                <p>Turning analysis into clear, decision-ready narratives.</p>
+                <div class="tags">
+                    <span class="tag">Descriptive Statistics</span>
+                    <span class="tag">EDA</span>
+                    <span class="tag">KPI Design</span>
+                    <span class="tag">Data Storytelling</span>
+                    <span class="tag">Data Governance</span>
                 </div>
             </div>
 
